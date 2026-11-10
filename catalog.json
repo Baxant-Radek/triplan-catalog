@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 21,
-  "updatedAt": "2026-08-17",
-  "nextRaceID": 148,
+  "catalogVersion": 25,
+  "updatedAt": "2026-10-28",
+  "nextRaceID": 214,
   "races": [
     {
       "id": 102,
@@ -355,10 +355,7 @@
       "id": 119,
       "name": "XTERRA Czech Republic Super Sprint Distance",
       "date": "2026-08-09",
-      "distance": "other",
-      "customSwimMeters": 200,
-      "customBikeKm": 6.0,
-      "customRunKm": 2.0,
+      "distance": "supersprint",
       "country": "CZ",
       "organizer": "other",
       "location": "Prachatice",
@@ -469,20 +466,9 @@
       "distance": "ironman",
       "country": "DK",
       "organizer": "ironman",
-      "location": "DK - Copenhagen",
+      "location": "Copenhagen",
       "websiteURL": "https://www.ironman.com/races/im-copenhagen",
       "seriesID": "copenhagen"
-    },
-    {
-      "id": 143,
-      "name": "IM Kalmar",
-      "date": "2026-08-21",
-      "distance": "ironman",
-      "country": "SE",
-      "organizer": "ironman",
-      "location": "Kalmar",
-      "websiteURL": "https://www.ironman.com/races/im-kalmar",
-      "seriesID": "kalmar"
     },
     {
       "id": 34,
@@ -1044,6 +1030,32 @@
       "seriesID": "belek-703"
     },
     {
+      "id": 206,
+      "name": "COELMO Napoli City Half Marathon",
+      "date": "2027-02-21",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 21.0975,
+      "country": "IT",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "Napoli",
+      "websiteURL": "https://www.runczech.com/cs/akce/coelmo-napoli-city-half-marathon-2027",
+      "seriesID": "r-napoli-hm"
+    },
+    {
+      "id": 148,
+      "name": "Lanzarote T50",
+      "date": "2027-03-06",
+      "distance": "t50",
+      "country": "ES",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Lanzarote",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "lanzarote-t50"
+    },
+    {
       "id": 139,
       "name": "70.3 Vilamoura-Algarve",
       "date": "2027-04-03",
@@ -1055,8 +1067,59 @@
       "seriesID": "vilamoura-703"
     },
     {
+      "id": 207,
+      "name": "Generali 1/2Maraton Praha",
+      "date": "2027-04-03",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 21.0975,
+      "country": "CZ",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "Praha",
+      "websiteURL": "https://www.runczech.com/cs/akce/generali-1-2maraton-praha-2027",
+      "seriesID": "r-praha-hm"
+    },
+    {
+      "id": 208,
+      "name": "GENERALI BERLIN HALF MARATHON",
+      "date": "2027-04-04",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 21.0975,
+      "country": "DE",
+      "organizer": "other",
+      "location": "Berlin",
+      "websiteURL": "https://www.generali-berliner-halbmarathon.de/en/",
+      "seriesID": "r-berlin-hm"
+    },
+    {
+      "id": 149,
+      "name": "Tarragona T50",
+      "date": "2027-04-10",
+      "distance": "t50",
+      "country": "ES",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Tarragona",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "tarragona-t50"
+    },
+    {
+      "id": 150,
+      "name": "Greek Hero SP5",
+      "date": "2027-04-10",
+      "distance": "half",
+      "country": "GR",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Corfu",
+      "websiteURL": "https://www.xtriworldtour.com/greek-hero-sp5",
+      "seriesID": "greek-hero-sp5"
+    },
+    {
       "id": 88,
-      "name": "Challenge Grand Canaria - 100",
+      "name": "Challenge Mogán-Gran Canaria - 100",
       "date": "2027-04-17",
       "distance": "t100",
       "country": "ES",
@@ -1067,17 +1130,17 @@
     },
     {
       "id": 89,
-      "name": "Challenge Grand Canaria - 50",
+      "name": "Challenge Mogán-Gran Canaria - Standard",
       "date": "2027-04-17",
       "distance": "other",
-      "customSwimMeters": 1000,
-      "customBikeKm": 40.0,
-      "customRunKm": 9.0,
+      "customSwimMeters": 1900,
+      "customBikeKm": 42.0,
+      "customRunKm": 12.6,
       "country": "ES",
       "organizer": "challenge",
       "location": "Gran Canaria",
       "websiteURL": "https://challenge-grancanaria.com/en/",
-      "seriesID": "canaria-t50"
+      "seriesID": "canaria-standard"
     },
     {
       "id": 60,
@@ -1102,6 +1165,20 @@
       "seriesID": "jesolo-703"
     },
     {
+      "id": 209,
+      "name": "Vodafone Maraton Praha",
+      "date": "2027-05-02",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 42.195,
+      "country": "CZ",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "Praha",
+      "websiteURL": "https://www.runczech.com/cs/akce/vodafone-maraton-praha-2027",
+      "seriesID": "r-praha-m"
+    },
+    {
       "id": 11,
       "name": "70.3 Alcúdia-Mallorca",
       "date": "2027-05-08",
@@ -1111,28 +1188,6 @@
       "location": "Alcúdia",
       "websiteURL": "https://www.ironman.com/races/im703-mallorca",
       "seriesID": "alcudia-703"
-    },
-    {
-      "id": 90,
-      "name": "Challenge Cesenatico - 100",
-      "date": "2027-05-09",
-      "distance": "t100",
-      "country": "IT",
-      "organizer": "challenge",
-      "location": "Cesenatico",
-      "websiteURL": "https://challengefamily.com/races/challenge-cesenatico/",
-      "seriesID": "cesenatico-t100"
-    },
-    {
-      "id": 91,
-      "name": "Challenge Cesenatico - Sprint",
-      "date": "2027-05-09",
-      "distance": "sprint",
-      "country": "IT",
-      "organizer": "challenge",
-      "location": "Cesenatico",
-      "websiteURL": "https://challengefamily.com/races/challenge-cesenatico/",
-      "seriesID": "cesenatico-sprint"
     },
     {
       "id": 92,
@@ -1147,17 +1202,17 @@
     },
     {
       "id": 93,
-      "name": "Challenge Salou-Costa Daurada - Short",
+      "name": "Challenge Salou-Costa Daurada - Standard",
       "date": "2027-05-09",
       "distance": "other",
-      "customSwimMeters": 1000,
-      "customBikeKm": 54.0,
-      "customRunKm": 9.0,
+      "customSwimMeters": 1900,
+      "customBikeKm": 55.0,
+      "customRunKm": 11.0,
       "country": "ES",
       "organizer": "challenge",
       "location": "Salou",
       "websiteURL": "https://challengefamily.com/races/challenge-salou-costa-daurada/",
-      "seriesID": "salou-short"
+      "seriesID": "salou-standard"
     },
     {
       "id": 62,
@@ -1169,6 +1224,42 @@
       "location": "Lanzarote",
       "websiteURL": "https://www.ironman.com/races/im-lanzarote",
       "seriesID": "lanzarote"
+    },
+    {
+      "id": 210,
+      "name": "Mattoni 1/2Maraton Karlovy Vary",
+      "date": "2027-05-15",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 21.0975,
+      "country": "CZ",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "Karlovy Vary",
+      "websiteURL": "https://www.runczech.com/cs/akce/mattoni-running-festival-karlovy-vary-2027",
+      "seriesID": "r-karlovy-vary-hm"
+    },
+    {
+      "id": 90,
+      "name": "Challenge Cesenatico - 100",
+      "date": "2027-05-16",
+      "distance": "t100",
+      "country": "IT",
+      "organizer": "challenge",
+      "location": "Cesenatico",
+      "websiteURL": "https://challengefamily.com/races/challenge-cesenatico/",
+      "seriesID": "cesenatico-t100"
+    },
+    {
+      "id": 91,
+      "name": "Challenge Cesenatico - Sprint",
+      "date": "2027-05-16",
+      "distance": "sprint",
+      "country": "IT",
+      "organizer": "challenge",
+      "location": "Cesenatico",
+      "websiteURL": "https://challengefamily.com/races/challenge-cesenatico/",
+      "seriesID": "cesenatico-sprint"
     },
     {
       "id": 12,
@@ -1191,6 +1282,20 @@
       "location": "Šamorín",
       "websiteURL": "https://challengefamily.com/races/the-championship/",
       "seriesID": "samorin-sprint"
+    },
+    {
+      "id": 151,
+      "name": "Challenge Šamorín - Tryathlon",
+      "date": "2027-05-22",
+      "distance": "other",
+      "customSwimMeters": 300,
+      "customBikeKm": 13.0,
+      "customRunKm": 3.0,
+      "country": "SK",
+      "organizer": "challenge",
+      "location": "Šamorín",
+      "websiteURL": "https://challengefamily.com/races/the-championship/",
+      "seriesID": "samorin-tryathlon"
     },
     {
       "id": 17,
@@ -1237,6 +1342,53 @@
       "seriesID": "aix-703"
     },
     {
+      "id": 152,
+      "name": "5150 Kraichgau",
+      "date": "2027-05-23",
+      "distance": "olympic",
+      "country": "DE",
+      "organizer": "ironman",
+      "location": "Kraichgau",
+      "websiteURL": "https://www.ironman.com/races/5150-kraichgau",
+      "seriesID": "kraichgau-5150"
+    },
+    {
+      "id": 153,
+      "name": "70.3 Kraichgau",
+      "date": "2027-05-23",
+      "distance": "half",
+      "country": "DE",
+      "organizer": "ironman",
+      "location": "Kraichgau",
+      "websiteURL": "https://www.ironman.com/races/im703-kraichgau",
+      "seriesID": "kraichgau-703"
+    },
+    {
+      "id": 154,
+      "name": "Triatlon Konopiště",
+      "date": "2027-05-29",
+      "distance": "sprint",
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Konopiště",
+      "websiteURL": "http://www.triatlon-konopiste.cz/",
+      "seriesID": "konopiste"
+    },
+    {
+      "id": 211,
+      "name": "Mattoni 1/2Maraton České Budějovice",
+      "date": "2027-05-29",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 21.0975,
+      "country": "CZ",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "České Budějovice",
+      "websiteURL": "https://www.runczech.com/cs/akce/mattoni-running-festival-ceske-budejovice-2027",
+      "seriesID": "r-ceske-budejovice-hm"
+    },
+    {
       "id": 64,
       "name": "70.3 Alghero",
       "date": "2027-05-30",
@@ -1246,6 +1398,18 @@
       "location": "Alghero",
       "websiteURL": "https://www.ironman.com/races/im703-alghero",
       "seriesID": "alghero-703"
+    },
+    {
+      "id": 155,
+      "name": "Rome T50",
+      "date": "2027-06-05",
+      "distance": "t50",
+      "country": "IT",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Rome",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "rome-t50"
     },
     {
       "id": 65,
@@ -1303,6 +1467,32 @@
       "seriesID": "czechman-703"
     },
     {
+      "id": 156,
+      "name": "Celtman!",
+      "date": "2027-06-12",
+      "distance": "ironman",
+      "country": "GB",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Torridon",
+      "websiteURL": "https://www.xtriworldtour.com/celtman",
+      "seriesID": "celtman"
+    },
+    {
+      "id": 212,
+      "name": "Mattoni 1/2Maraton Olomouc",
+      "date": "2027-06-12",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 21.0975,
+      "country": "CZ",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "Olomouc",
+      "websiteURL": "https://www.runczech.com/cs/akce/mattoni-running-festival-olomouc-2027",
+      "seriesID": "r-olomouc-hm"
+    },
+    {
       "id": 14,
       "name": "Czechman - Short",
       "date": "2027-06-13",
@@ -1326,6 +1516,30 @@
       "location": "Klagenfurt",
       "websiteURL": "https://www.ironman.com/races/im-austria",
       "seriesID": "klagenfurt"
+    },
+    {
+      "id": 157,
+      "name": "Quiberon T50",
+      "date": "2027-06-19",
+      "distance": "t50",
+      "country": "FR",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Quiberon",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "quiberon-t50"
+    },
+    {
+      "id": 158,
+      "name": "Celtman! SP5",
+      "date": "2027-06-19",
+      "distance": "half",
+      "country": "GB",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Torridon",
+      "websiteURL": "https://www.xtriworldtour.com/celtman-sp5",
+      "seriesID": "celtman-sp5"
     },
     {
       "id": 70,
@@ -1386,6 +1600,18 @@
       "seriesID": "moraviaman-m50"
     },
     {
+      "id": 159,
+      "name": "Swissman",
+      "date": "2027-06-26",
+      "distance": "ironman",
+      "country": "CH",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Ascona",
+      "websiteURL": "https://www.xtriworldtour.com/swissman",
+      "seriesID": "swissman"
+    },
+    {
       "id": 71,
       "name": "Les Sables d Olonne-Vendee",
       "date": "2027-06-27",
@@ -1430,26 +1656,16 @@
       "seriesID": "walchsee-t100"
     },
     {
-      "id": 98,
-      "name": "Challenge Sandefjord - Middle",
-      "date": "2027-06-27",
-      "distance": "half",
-      "country": "NO",
-      "organizer": "challenge",
-      "location": "Sandefjord",
-      "websiteURL": "https://challengefamily.com/races/challenge-sandefjord/",
-      "seriesID": "sandefjord-703"
-    },
-    {
-      "id": 99,
-      "name": "Challenge Sandefjord - Standard",
-      "date": "2027-06-27",
-      "distance": "olympic",
-      "country": "NO",
-      "organizer": "challenge",
-      "location": "Sandefjord",
-      "websiteURL": "https://challengefamily.com/races/challenge-sandefjord/",
-      "seriesID": "sandefjord-5150"
+      "id": 160,
+      "name": "Tiszaújváros T50",
+      "date": "2027-07-03",
+      "distance": "t50",
+      "country": "HU",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Tiszaújváros",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "tiszaujvaros-t50"
     },
     {
       "id": 15,
@@ -1472,6 +1688,42 @@
       "location": "Thun",
       "websiteURL": "https://www.ironman.com/races/im-switzerland",
       "seriesID": "switzerland"
+    },
+    {
+      "id": 161,
+      "name": "Swedeman SP5",
+      "date": "2027-07-08",
+      "distance": "half",
+      "country": "SE",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Åre",
+      "websiteURL": "https://www.xtriworldtour.com/swedeman-sp5",
+      "seriesID": "swedeman-sp5"
+    },
+    {
+      "id": 162,
+      "name": "ORAVAMAN SP5",
+      "date": "2027-07-10",
+      "distance": "half",
+      "country": "SK",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Orava",
+      "websiteURL": "https://www.xtriworldtour.com/oravamansp5",
+      "seriesID": "oravaman-sp5"
+    },
+    {
+      "id": 163,
+      "name": "Swedeman",
+      "date": "2027-07-10",
+      "distance": "ironman",
+      "country": "SE",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Åre",
+      "websiteURL": "https://www.xtriworldtour.com/swedeman",
+      "seriesID": "swedeman"
     },
     {
       "id": 75,
@@ -1529,6 +1781,102 @@
       "seriesID": "luxembourg-703"
     },
     {
+      "id": 164,
+      "name": "Munich T50",
+      "date": "2027-07-24",
+      "distance": "t50",
+      "country": "DE",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Munich",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "munich-t50"
+    },
+    {
+      "id": 165,
+      "name": "Tallinn",
+      "date": "2027-08-07",
+      "distance": "ironman",
+      "country": "EE",
+      "organizer": "ironman",
+      "location": "Tallinn",
+      "websiteURL": "https://www.ironman.com/races/im-tallinn",
+      "seriesID": "tallinn"
+    },
+    {
+      "id": 166,
+      "name": "Norseman",
+      "date": "2027-08-07",
+      "distance": "ironman",
+      "country": "NO",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Eidfjord",
+      "websiteURL": "https://www.xtriworldtour.com/norseman",
+      "seriesID": "norseman"
+    },
+    {
+      "id": 167,
+      "name": "XTERRA Czech Republic Full Distance (World Cup)",
+      "date": "2027-08-07",
+      "distance": "other",
+      "customSwimMeters": 1500,
+      "customBikeKm": 33.0,
+      "customRunKm": 10.5,
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Prachatice",
+      "websiteURL": "https://www.xterraplanet.com/event/xterra-czech-republic",
+      "seriesID": "xterra-prachatice"
+    },
+    {
+      "id": 168,
+      "name": "XTERRA Czech Republic Sprint Distance",
+      "date": "2027-08-07",
+      "distance": "other",
+      "customSwimMeters": 250,
+      "customBikeKm": 15.0,
+      "customRunKm": 5.0,
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Prachatice",
+      "websiteURL": "https://www.xterraplanet.com/event/xterra-czech-republic",
+      "seriesID": "xterra-prachatice-sprint"
+    },
+    {
+      "id": 169,
+      "name": "70.3 Leipzig",
+      "date": "2027-08-08",
+      "distance": "half",
+      "country": "DE",
+      "organizer": "ironman",
+      "location": "Leipzig",
+      "websiteURL": "https://www.ironman.com/races/im703-leipzig",
+      "seriesID": "leipzig-703"
+    },
+    {
+      "id": 170,
+      "name": "70.3 Tallinn",
+      "date": "2027-08-08",
+      "distance": "half",
+      "country": "EE",
+      "organizer": "ironman",
+      "location": "Tallinn",
+      "websiteURL": "https://www.ironman.com/races/im703-tallinn",
+      "seriesID": "tallinn-703"
+    },
+    {
+      "id": 171,
+      "name": "XTERRA Czech Republic Super Sprint Distance",
+      "date": "2027-08-08",
+      "distance": "supersprint",
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Prachatice",
+      "websiteURL": "https://www.xterraplanet.com/event/xterra-czech-republic",
+      "seriesID": "xterra-prachatice-s-sprint"
+    },
+    {
       "id": 142,
       "name": "IM Leeds",
       "date": "2027-08-15",
@@ -1540,15 +1888,100 @@
       "seriesID": "leeds"
     },
     {
+      "id": 143,
+      "name": "IM Kalmar",
+      "date": "2027-08-21",
+      "distance": "ironman",
+      "country": "SE",
+      "organizer": "ironman",
+      "location": "Kalmar",
+      "websiteURL": "https://www.ironman.com/races/im-kalmar",
+      "seriesID": "kalmar"
+    },
+    {
+      "id": 172,
+      "name": "London T100 - 100",
+      "date": "2027-08-21",
+      "distance": "t100",
+      "country": "GB",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "London",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "london-t100"
+    },
+    {
+      "id": 173,
+      "name": "KRUŠNOMAN Extreme – PUNK",
+      "date": "2027-08-21",
+      "distance": "other",
+      "customSwimMeters": 4000,
+      "customBikeKm": 184.0,
+      "customRunKm": 44.0,
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Klíny",
+      "websiteURL": "https://www.krusnoman.com/",
+      "seriesID": "krusnoman-punk"
+    },
+    {
+      "id": 174,
+      "name": "KRUŠNOMAN Extreme – ROCK",
+      "date": "2027-08-21",
+      "distance": "other",
+      "customSwimMeters": 2000,
+      "customBikeKm": 98.0,
+      "customRunKm": 28.0,
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Klíny",
+      "websiteURL": "https://www.krusnoman.com/",
+      "seriesID": "krusnoman-rock"
+    },
+    {
       "id": 144,
       "name": "IM Copenhagen",
       "date": "2027-08-22",
       "distance": "ironman",
       "country": "DK",
       "organizer": "ironman",
-      "location": "DK - Copenhagen",
+      "location": "Copenhagen",
       "websiteURL": "https://www.ironman.com/races/im-copenhagen",
       "seriesID": "copenhagen"
+    },
+    {
+      "id": 175,
+      "name": "70.3 Vichy",
+      "date": "2027-08-22",
+      "distance": "half",
+      "country": "FR",
+      "organizer": "ironman",
+      "location": "Vichy",
+      "websiteURL": "https://www.ironman.com/races/im703-vichy",
+      "seriesID": "vichy-703"
+    },
+    {
+      "id": 176,
+      "name": "Vichy",
+      "date": "2027-08-22",
+      "distance": "ironman",
+      "country": "FR",
+      "organizer": "ironman",
+      "location": "Vichy",
+      "websiteURL": "https://www.ironman.com/races/im-vichy",
+      "seriesID": "vichy"
+    },
+    {
+      "id": 177,
+      "name": "Karlovy Vary T50",
+      "date": "2027-08-28",
+      "distance": "t50",
+      "country": "CZ",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Karlovy Vary",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "karlovy-vary-t50"
     },
     {
       "id": 18,
@@ -1573,6 +2006,124 @@
       "seriesID": "duisburg-703"
     },
     {
+      "id": 178,
+      "name": "ICON",
+      "date": "2027-09-03",
+      "distance": "ironman",
+      "country": "IT",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Livigno",
+      "websiteURL": "https://www.xtriworldtour.com/icon",
+      "seriesID": "icon"
+    },
+    {
+      "id": 179,
+      "name": "JÁNOŠÍK Slovak Xtreme Triathlon",
+      "date": "2027-09-04",
+      "distance": "ironman",
+      "country": "SK",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Terchová",
+      "websiteURL": "https://svkxtri.com/",
+      "seriesID": "janosik"
+    },
+    {
+      "id": 180,
+      "name": "Belgium Knokke-Heist",
+      "date": "2027-09-05",
+      "distance": "ironman",
+      "country": "BE",
+      "organizer": "ironman",
+      "location": "Knokke-Heist",
+      "websiteURL": "https://www.ironman.com/races/im-knokke-heist",
+      "seriesID": "knokke-heist"
+    },
+    {
+      "id": 181,
+      "name": "Blacklake SP5",
+      "date": "2027-09-09",
+      "distance": "half",
+      "country": "ME",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Žabljak",
+      "websiteURL": "https://www.xtriworldtour.com/blacklake-sp5",
+      "seriesID": "blacklake-sp5"
+    },
+    {
+      "id": 182,
+      "name": "Challenge Almere-Amsterdam - Long",
+      "date": "2027-09-11",
+      "distance": "ironman",
+      "country": "NL",
+      "organizer": "challenge",
+      "location": "Almere",
+      "websiteURL": "https://challengefamily.com/races/challenge-almere-amsterdam/",
+      "seriesID": "almere-amsterdam-long"
+    },
+    {
+      "id": 183,
+      "name": "Challenge Almere-Amsterdam - Middle",
+      "date": "2027-09-11",
+      "distance": "other",
+      "customSwimMeters": 1900,
+      "customBikeKm": 94.0,
+      "customRunKm": 21.1,
+      "country": "NL",
+      "organizer": "challenge",
+      "location": "Almere",
+      "websiteURL": "https://challengefamily.com/races/challenge-almere-amsterdam/",
+      "seriesID": "almere-amsterdam-middle"
+    },
+    {
+      "id": 184,
+      "name": "Challenge Almere-Amsterdam - Super Sprint",
+      "date": "2027-09-11",
+      "distance": "supersprint",
+      "country": "NL",
+      "organizer": "challenge",
+      "location": "Almere",
+      "websiteURL": "https://challengefamily.com/races/challenge-almere-amsterdam/",
+      "seriesID": "almere-amsterdam-ss"
+    },
+    {
+      "id": 185,
+      "name": "5150 Erkner",
+      "date": "2027-09-11",
+      "distance": "olympic",
+      "country": "DE",
+      "organizer": "ironman",
+      "location": "Erkner",
+      "websiteURL": "https://www.ironman.com/races/5150-erkner",
+      "seriesID": "erkner-5150"
+    },
+    {
+      "id": 186,
+      "name": "Hamburg T50",
+      "date": "2027-09-11",
+      "distance": "t50",
+      "country": "DE",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Hamburg",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "hamburg-t50"
+    },
+    {
+      "id": 187,
+      "name": "Blacklake",
+      "date": "2027-09-11",
+      "distance": "ironman",
+      "country": "ME",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Žabljak",
+      "websiteURL": "https://www.xtriworldtour.com/blacklake",
+      "seriesID": "blacklake"
+    },
+    {
       "id": 146,
       "name": "IM France",
       "date": "2027-09-12",
@@ -1587,12 +2138,147 @@
       "id": 147,
       "name": "70.3 Nice",
       "date": "2027-09-12",
-      "distance": "ironman",
+      "distance": "half",
       "country": "FR",
       "organizer": "ironman",
       "location": "Nice",
-      "websiteURL": "https://www.ironman.com/races/im-france",
+      "websiteURL": "https://www.ironman.com/races/im703-nice",
       "seriesID": "nice-703"
+    },
+    {
+      "id": 188,
+      "name": "70.3 Erkner",
+      "date": "2027-09-12",
+      "distance": "half",
+      "country": "DE",
+      "organizer": "ironman",
+      "location": "Erkner",
+      "websiteURL": "https://www.ironman.com/races/im703-erkner",
+      "seriesID": "erkner-703"
+    },
+    {
+      "id": 189,
+      "name": "70.3 Weymouth",
+      "date": "2027-09-12",
+      "distance": "half",
+      "country": "GB",
+      "organizer": "ironman",
+      "location": "Weymouth",
+      "websiteURL": "https://www.ironman.com/races/im703-weymouth",
+      "seriesID": "weymouth-703"
+    },
+    {
+      "id": 190,
+      "name": "Italy Emilia Romagna",
+      "date": "2027-09-18",
+      "distance": "ironman",
+      "country": "IT",
+      "organizer": "ironman",
+      "location": "Cervia",
+      "websiteURL": "https://www.ironman.com/races/im-emilia-romagna",
+      "seriesID": "emilia"
+    },
+    {
+      "id": 191,
+      "name": "Marbella T100",
+      "date": "2027-09-18",
+      "distance": "t100",
+      "country": "ES",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Marbella",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "marbella-t100"
+    },
+    {
+      "id": 192,
+      "name": "70.3 Emilia Romagna",
+      "date": "2027-09-19",
+      "distance": "half",
+      "country": "IT",
+      "organizer": "ironman",
+      "location": "Cervia",
+      "websiteURL": "https://www.ironman.com/races/im703-emilia-romagna",
+      "seriesID": "emilia-703"
+    },
+    {
+      "id": 193,
+      "name": "Wales",
+      "date": "2027-09-19",
+      "distance": "ironman",
+      "country": "GB",
+      "organizer": "ironman",
+      "location": "Pembrokeshire",
+      "websiteURL": "https://www.ironman.com/races/im-wales",
+      "seriesID": "wales"
+    },
+    {
+      "id": 194,
+      "name": "70.3 Mamaia Constanta",
+      "date": "2027-09-26",
+      "distance": "half",
+      "country": "RO",
+      "organizer": "ironman",
+      "location": "Mamaia",
+      "websiteURL": "https://www.ironman.com/races/im703-mamaia",
+      "seriesID": "mamaia-constanta-703"
+    },
+    {
+      "id": 213,
+      "name": "GENERALI BERLIN-MARATHON",
+      "date": "2027-09-26",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 42.195,
+      "country": "DE",
+      "organizer": "other",
+      "location": "Berlin",
+      "websiteURL": "https://www.bmw-berlin-marathon.com/en/",
+      "seriesID": "r-berlin-m"
+    },
+    {
+      "id": 195,
+      "name": "Challenge Vieux-Boucau - 100",
+      "date": "2027-10-02",
+      "distance": "t100",
+      "country": "FR",
+      "organizer": "challenge",
+      "location": "Vieux-Boucau-les-Bains",
+      "websiteURL": "https://challengefamily.com/races/challenge-vieux-boucau/",
+      "seriesID": "vieux-boucau-t100"
+    },
+    {
+      "id": 196,
+      "name": "Challenge Vieux-Boucau - Sprint",
+      "date": "2027-10-02",
+      "distance": "sprint",
+      "country": "FR",
+      "organizer": "challenge",
+      "location": "Vieux-Boucau-les-Bains",
+      "websiteURL": "https://challengefamily.com/races/challenge-vieux-boucau/",
+      "seriesID": "vieux-boucau-sprint"
+    },
+    {
+      "id": 197,
+      "name": "Challenge Vieux-Boucau - Standard",
+      "date": "2027-10-02",
+      "distance": "olympic",
+      "country": "FR",
+      "organizer": "challenge",
+      "location": "Vieux-Boucau-les-Bains",
+      "websiteURL": "https://challengefamily.com/races/challenge-vieux-boucau/",
+      "seriesID": "vieux-boucau-standard"
+    },
+    {
+      "id": 198,
+      "name": "Calella-Barcelona",
+      "date": "2027-10-03",
+      "distance": "ironman",
+      "country": "ES",
+      "organizer": "ironman",
+      "location": "Calella",
+      "websiteURL": "https://www.ironman.com/races/im-barcelona",
+      "seriesID": "calella"
     },
     {
       "id": 19,
@@ -1604,6 +2290,86 @@
       "location": "Děčín",
       "websiteURL": "https://www.czxtri.com/",
       "seriesID": "winterman"
+    },
+    {
+      "id": 199,
+      "name": "Challenge Peguera-Mallorca - 100",
+      "date": "2027-10-16",
+      "distance": "t100",
+      "country": "ES",
+      "organizer": "challenge",
+      "location": "Mallorca",
+      "websiteURL": "https://challengefamily.com/races/challenge-peguera-mallorca/",
+      "seriesID": "peguera-mallorca-t100"
+    },
+    {
+      "id": 200,
+      "name": "Greek Hero",
+      "date": "2027-10-16",
+      "distance": "ironman",
+      "country": "GR",
+      "organizer": "xtri",
+      "organizerCustomName": "XTRI World Tour",
+      "location": "Corfu",
+      "websiteURL": "https://www.xtriworldtour.com/greek-hero",
+      "seriesID": "greek-hero"
+    },
+    {
+      "id": 201,
+      "name": "70.3 Portugal-Cascais",
+      "date": "2027-10-23",
+      "distance": "half",
+      "country": "PT",
+      "organizer": "ironman",
+      "location": "Cascais",
+      "websiteURL": "https://www.ironman.com/races/im703-cascais",
+      "seriesID": "cascais-703"
+    },
+    {
+      "id": 202,
+      "name": "IM Portugal-Cascais",
+      "date": "2027-10-23",
+      "distance": "ironman",
+      "country": "PT",
+      "organizer": "ironman",
+      "location": "Cascais",
+      "websiteURL": "https://www.ironman.com/races/im-cascais",
+      "seriesID": "cascais"
+    },
+    {
+      "id": 203,
+      "name": "Forte Village T100 - 100",
+      "date": "2027-10-23",
+      "distance": "t100",
+      "country": "IT",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Sardinia",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "forte-village-t100"
+    },
+    {
+      "id": 204,
+      "name": "Forte Village T100 - Sprint",
+      "date": "2027-10-23",
+      "distance": "sprint",
+      "country": "IT",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Sardinia",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "forte-village-sprint"
+    },
+    {
+      "id": 205,
+      "name": "70.3 Málaga",
+      "date": "2027-10-31",
+      "distance": "half",
+      "country": "ES",
+      "organizer": "ironman",
+      "location": "Málaga",
+      "websiteURL": "https://www.ironman.com/races/im703-malaga",
+      "seriesID": "malaga-703"
     }
   ]
 }
