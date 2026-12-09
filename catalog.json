@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 25,
-  "updatedAt": "2026-10-28",
-  "nextRaceID": 214,
+  "catalogVersion": 26,
+  "updatedAt": "2026-12-09",
+  "nextRaceID": 230,
   "races": [
     {
       "id": 102,
@@ -1154,6 +1154,19 @@
       "seriesID": "valencia-703"
     },
     {
+      "id": 225,
+      "name": "Vienna City Marathon",
+      "date": "2027-04-18",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 42.195,
+      "country": "AT",
+      "organizer": "other",
+      "location": "Wien",
+      "websiteURL": "https://www.vienna-marathon.com/",
+      "seriesID": "r-wien-m"
+    },
+    {
       "id": 61,
       "name": "70.3 Venice-Jesolo",
       "date": "2027-04-24",
@@ -1163,6 +1176,19 @@
       "location": "Jesolo",
       "websiteURL": "https://www.ironman.com/races/im703-venice-jesolo",
       "seriesID": "jesolo-703"
+    },
+    {
+      "id": 226,
+      "name": "TCS London Marathon",
+      "date": "2027-04-25",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 42.195,
+      "country": "GB",
+      "organizer": "other",
+      "location": "London",
+      "websiteURL": "https://www.londonmarathonevents.co.uk/london-marathon",
+      "seriesID": "r-london-m"
     },
     {
       "id": 209,
@@ -1575,6 +1601,28 @@
       "seriesID": "gdansk-sprint"
     },
     {
+      "id": 217,
+      "name": "70.3 Ohrid",
+      "date": "2027-06-20",
+      "distance": "half",
+      "country": "MK",
+      "organizer": "ironman",
+      "location": "Ohrid",
+      "websiteURL": "https://www.ironman.com/races/im703-ohrid",
+      "seriesID": "ohrid-703"
+    },
+    {
+      "id": 218,
+      "name": "5150 Westfriesland",
+      "date": "2027-06-20",
+      "distance": "olympic",
+      "country": "NL",
+      "organizer": "ironman",
+      "location": "Hoorn",
+      "websiteURL": "https://www.ironman.com/races/5150-westfriesland",
+      "seriesID": "westfriesland-5150"
+    },
+    {
       "id": 136,
       "name": "Moraviaman",
       "date": "2027-06-26",
@@ -1888,6 +1936,28 @@
       "seriesID": "leeds"
     },
     {
+      "id": 215,
+      "name": "70.3 Hradec Králové",
+      "date": "2027-08-15",
+      "distance": "half",
+      "country": "CZ",
+      "organizer": "ironman",
+      "location": "Hradec Králové",
+      "websiteURL": "https://www.ironman.com/races/im703-hradec-kralove",
+      "seriesID": "hradec-703"
+    },
+    {
+      "id": 216,
+      "name": "5150 Hradec Králové",
+      "date": "2027-08-15",
+      "distance": "olympic",
+      "country": "CZ",
+      "organizer": "ironman",
+      "location": "Hradec Králové",
+      "websiteURL": "https://www.ironman.com/races/5150-hradec-kralove",
+      "seriesID": "hradec-5150"
+    },
+    {
       "id": 143,
       "name": "IM Kalmar",
       "date": "2027-08-21",
@@ -2030,6 +2100,20 @@
       "seriesID": "janosik"
     },
     {
+      "id": 224,
+      "name": "Birell Grand Prix Praha 10 km",
+      "date": "2027-09-04",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 10.0,
+      "country": "CZ",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "Praha",
+      "websiteURL": "https://www.runczech.com/cs/akce/birell-grand-prix-praha-10-km-2027",
+      "seriesID": "r-praha-10"
+    },
+    {
       "id": 180,
       "name": "Belgium Knokke-Heist",
       "date": "2027-09-05",
@@ -2039,6 +2123,17 @@
       "location": "Knokke-Heist",
       "websiteURL": "https://www.ironman.com/races/im-knokke-heist",
       "seriesID": "knokke-heist"
+    },
+    {
+      "id": 219,
+      "name": "70.3 Maastricht-Limburg",
+      "date": "2027-09-05",
+      "distance": "half",
+      "country": "NL",
+      "organizer": "ironman",
+      "location": "Maastricht",
+      "websiteURL": "https://www.ironman.com/races/im703-maastricht-limburg",
+      "seriesID": "maastricht-703"
     },
     {
       "id": 181,
@@ -2168,6 +2263,17 @@
       "seriesID": "weymouth-703"
     },
     {
+      "id": 220,
+      "name": "70.3 Belgrade",
+      "date": "2027-09-12",
+      "distance": "half",
+      "country": "RS",
+      "organizer": "ironman",
+      "location": "Belgrade",
+      "websiteURL": "https://www.ironman.com/races/im703-belgrade",
+      "seriesID": "belgrade-703"
+    },
+    {
       "id": 190,
       "name": "Italy Emilia Romagna",
       "date": "2027-09-18",
@@ -2189,6 +2295,20 @@
       "location": "Marbella",
       "websiteURL": "https://t100triathlon.com/",
       "seriesID": "marbella-t100"
+    },
+    {
+      "id": 223,
+      "name": "Mattoni 1/2Maraton Ústí nad Labem",
+      "date": "2027-09-18",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 21.0975,
+      "country": "CZ",
+      "organizer": "other",
+      "organizerCustomName": "RunCzech",
+      "location": "Ústí nad Labem",
+      "websiteURL": "https://www.runczech.com/cs/akce/mattoni-running-festival-usti-nad-labem-2027",
+      "seriesID": "r-usti-nad-labem-hm"
     },
     {
       "id": 192,
@@ -2281,15 +2401,17 @@
       "seriesID": "calella"
     },
     {
-      "id": 19,
-      "name": "Winterman",
-      "date": "2027-10-10",
-      "distance": "ironman",
-      "country": "CZ",
+      "id": 227,
+      "name": "Medzinárodný maratón mieru Košice",
+      "date": "2027-10-03",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 42.195,
+      "country": "SK",
       "organizer": "other",
-      "location": "Děčín",
-      "websiteURL": "https://www.czxtri.com/",
-      "seriesID": "winterman"
+      "location": "Košice",
+      "websiteURL": "https://www.kosicemarathon.com/",
+      "seriesID": "r-kosice-m"
     },
     {
       "id": 199,
@@ -2313,6 +2435,42 @@
       "location": "Corfu",
       "websiteURL": "https://www.xtriworldtour.com/greek-hero",
       "seriesID": "greek-hero"
+    },
+    {
+      "id": 19,
+      "name": "Winterman",
+      "date": "2027-10-17",
+      "distance": "ironman",
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Děčín",
+      "websiteURL": "https://www.czxtri.com/",
+      "seriesID": "winterman"
+    },
+    {
+      "id": 214,
+      "name": "Winterman Infinit Speed",
+      "date": "2027-10-17",
+      "distance": "other",
+      "customSwimMeters": 2000,
+      "customBikeKm": 90.0,
+      "customRunKm": 28.0,
+      "country": "CZ",
+      "organizer": "other",
+      "location": "Děčín",
+      "websiteURL": "https://www.czxtri.com/",
+      "seriesID": "winterman-speed"
+    },
+    {
+      "id": 221,
+      "name": "70.3 Poreč",
+      "date": "2027-10-17",
+      "distance": "half",
+      "country": "HR",
+      "organizer": "ironman",
+      "location": "Porec",
+      "websiteURL": "https://www.ironman.com/races/im703-croatia",
+      "seriesID": "porec-703"
     },
     {
       "id": 201,
@@ -2370,6 +2528,43 @@
       "location": "Málaga",
       "websiteURL": "https://www.ironman.com/races/im703-malaga",
       "seriesID": "malaga-703"
+    },
+    {
+      "id": 222,
+      "name": "70.3 Costa Navarino, Peloponnese, Greece",
+      "date": "2027-10-31",
+      "distance": "half",
+      "country": "GR",
+      "organizer": "ironman",
+      "location": "Peloponnese",
+      "websiteURL": "https://www.ironman.com/races/im703-greece",
+      "seriesID": "peloponnese-703"
+    },
+    {
+      "id": 228,
+      "name": "TCS Amsterdam Marathon",
+      "date": "2027-10-31",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 42.195,
+      "country": "NL",
+      "organizer": "other",
+      "location": "Amsterdam",
+      "websiteURL": "https://www.tcsamsterdammarathon.eu/",
+      "seriesID": "r-amsterdam-m"
+    },
+    {
+      "id": 229,
+      "name": "Valencia Marathon",
+      "date": "2027-12-05",
+      "raceType": "running",
+      "distance": "other",
+      "customRunKm": 42.195,
+      "country": "ES",
+      "organizer": "other",
+      "location": "Valencia",
+      "websiteURL": "https://www.valenciaciudaddelrunning.com/en/marathon/",
+      "seriesID": "r-valencia-m"
     }
   ]
 }
