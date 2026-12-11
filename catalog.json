@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 26,
-  "updatedAt": "2026-12-09",
-  "nextRaceID": 230,
+  "catalogVersion": 27,
+  "updatedAt": "2026-12-11",
+  "nextRaceID": 236,
   "races": [
     {
       "id": 102,
@@ -1482,6 +1482,30 @@
       "seriesID": "bolton-703"
     },
     {
+      "id": 230,
+      "name": "Warsaw T100 - 100",
+      "date": "2027-06-06",
+      "distance": "t100",
+      "country": "PL",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Warsaw",
+      "websiteURL": "https://t100triathlon.com/participate/",
+      "seriesID": "warsaw-t100"
+    },
+    {
+      "id": 231,
+      "name": "Warsaw T100 - Olympic",
+      "date": "2027-06-06",
+      "distance": "olympic",
+      "country": "PL",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Warsaw",
+      "websiteURL": "https://t100triathlon.com/participate/",
+      "seriesID": "warsaw-olympic"
+    },
+    {
       "id": 13,
       "name": "Czechman",
       "date": "2027-06-12",
@@ -1958,6 +1982,30 @@
       "seriesID": "hradec-5150"
     },
     {
+      "id": 232,
+      "name": "Gdynia T100 - 100",
+      "date": "2027-08-15",
+      "distance": "t100",
+      "country": "PL",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Gdynia",
+      "websiteURL": "https://t100triathlon.com/participate/",
+      "seriesID": "gdynia-t100"
+    },
+    {
+      "id": 233,
+      "name": "Gdynia T100 - Olympic",
+      "date": "2027-08-15",
+      "distance": "olympic",
+      "country": "PL",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Gdynia",
+      "websiteURL": "https://t100triathlon.com/participate/",
+      "seriesID": "gdynia-5150"
+    },
+    {
       "id": 143,
       "name": "IM Kalmar",
       "date": "2027-08-21",
@@ -1967,18 +2015,6 @@
       "location": "Kalmar",
       "websiteURL": "https://www.ironman.com/races/im-kalmar",
       "seriesID": "kalmar"
-    },
-    {
-      "id": 172,
-      "name": "London T100 - 100",
-      "date": "2027-08-21",
-      "distance": "t100",
-      "country": "GB",
-      "organizer": "t100",
-      "organizerCustomName": "T100 / PTO",
-      "location": "London",
-      "websiteURL": "https://t100triathlon.com/",
-      "seriesID": "london-t100"
     },
     {
       "id": 173,
@@ -2018,6 +2054,18 @@
       "location": "Copenhagen",
       "websiteURL": "https://www.ironman.com/races/im-copenhagen",
       "seriesID": "copenhagen"
+    },
+    {
+      "id": 172,
+      "name": "London T100 - 100",
+      "date": "2027-08-22",
+      "distance": "t100",
+      "country": "GB",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "London",
+      "websiteURL": "https://t100triathlon.com/london/participate/",
+      "seriesID": "london-t100"
     },
     {
       "id": 175,
@@ -2074,6 +2122,30 @@
       "location": "Duisburg",
       "websiteURL": "https://www.ironman.com/races/im703-duisburg",
       "seriesID": "duisburg-703"
+    },
+    {
+      "id": 234,
+      "name": "Poznań T100 - 100",
+      "date": "2027-08-29",
+      "distance": "t100",
+      "country": "PL",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Poznań",
+      "websiteURL": "https://t100triathlon.com/participate/",
+      "seriesID": "poznan-t100"
+    },
+    {
+      "id": 235,
+      "name": "Poznań T100 - Olympic",
+      "date": "2027-08-29",
+      "distance": "olympic",
+      "country": "PL",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Poznań",
+      "websiteURL": "https://t100triathlon.com/participate/",
+      "seriesID": "poznan-5150"
     },
     {
       "id": 178,
@@ -2495,18 +2567,6 @@
       "seriesID": "cascais"
     },
     {
-      "id": 203,
-      "name": "Forte Village T100 - 100",
-      "date": "2027-10-23",
-      "distance": "t100",
-      "country": "IT",
-      "organizer": "t100",
-      "organizerCustomName": "T100 / PTO",
-      "location": "Sardinia",
-      "websiteURL": "https://t100triathlon.com/",
-      "seriesID": "forte-village-t100"
-    },
-    {
       "id": 204,
       "name": "Forte Village T100 - Sprint",
       "date": "2027-10-23",
@@ -2517,6 +2577,18 @@
       "location": "Sardinia",
       "websiteURL": "https://t100triathlon.com/",
       "seriesID": "forte-village-sprint"
+    },
+    {
+      "id": 203,
+      "name": "Forte Village T100 - 100",
+      "date": "2027-10-24",
+      "distance": "t100",
+      "country": "IT",
+      "organizer": "t100",
+      "organizerCustomName": "T100 / PTO",
+      "location": "Sardinia",
+      "websiteURL": "https://t100triathlon.com/",
+      "seriesID": "forte-village-t100"
     },
     {
       "id": 205,
